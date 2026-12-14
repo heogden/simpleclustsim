@@ -16,3 +16,12 @@
 **/full/output/after_*_processes.csv
 
 !instances/*/analysis/output/figures/*.tex
+# Local backups made by the HGAM incorporation workflow
+*.before_selected_hgam
+*.before_sitar_method
+**/simstudy_run.slurm
+**/simstudy_update*.slurm
+**/simstudy_script.R
+**/simstudy_script_checkpointed.R
+**/adastrumm_fve_run_metrics_rerun.csv
+**/adastrumm_fve_summary_rerun.csv

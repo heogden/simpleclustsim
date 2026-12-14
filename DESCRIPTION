@@ -20,14 +20,13 @@ Imports:
     glue,
     grDevices,
     grid,
-    knapsack,
     lifecycle,
     mvtnorm,
     nlme,
     purrr,
     readr,
     rlang,
-    simpleclust,
+    simpleclust (>= 0.1.1),
     sitar,
     splines,
     stats,
@@ -36,11 +35,17 @@ Imports:
     tidyr,
     withr
 Suggests:
+    adastrumm (>= 0.2.0),
     devtools,
     here,
-    tikzDevice
+    knapsack,
+    mgcv,
+    refund,
+    tikzDevice,
+    tidyverse
 Remotes:
-    heogden/simpleclust
+    heogden/adastrumm@b4a243f0c1b33ba5688a43f177b366bb96726499,
+    heogden/simpleclust@e80ef92f76d5b06f31d46af94ed330712897bbaf
 RoxygenNote: 7.3.1
 Depends: 
-    R (>= 3.5)
+    R (>= 4.1.0)

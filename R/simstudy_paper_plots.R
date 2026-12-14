@@ -7,7 +7,7 @@ paper_method_order <- function() {
     c(
         "AdaStruMM",
         "Local-GAM",
-        "HGAM-GS",
+        "HGAM-GS-FS-CR-K10",
         "PACE",
         "FACE",
         "bayesFPCA",
@@ -20,7 +20,7 @@ paper_method_colours <- function() {
     c(
         "AdaStruMM" = "#D55E00",
         "Local-GAM" = "#E69F00",
-        "HGAM-GS" = "#009E73",
+        "HGAM-GS-FS-CR-K10" = "#009E73",
         "PACE" = "#0072B2",
         "FACE" = "#CC79A7",
         "bayesFPCA" = "#56B4E9",
@@ -32,7 +32,7 @@ paper_method_shapes <- function() {
     c(
         "AdaStruMM" = 16,
         "Local-GAM" = 17,
-        "HGAM-GS" = 15,
+        "HGAM-GS-FS-CR-K10" = 15,
         "PACE" = 18,
         "FACE" = 3,
         "bayesFPCA" = 7,

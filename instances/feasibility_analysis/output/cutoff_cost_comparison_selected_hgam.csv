@@ -1,0 +1,4 @@
+fit_cutoff_minutes,n_cells,n_include,n_borderline,n_manual_review,n_exclude_time,n_exclude_resource,n_exclude_unreliable,n_cells_in_cost_estimate,projected_total_hours,projected_total_hours_buffered
+20,486,450,9,0,1,2,24,459,1817.5101722222223,2271.8877152777777
+25,486,451,8,0,1,2,24,459,1817.5101722222223,2271.8877152777777
+30,486,454,5,0,1,2,24,459,1817.5101722222223,2271.8877152777777

@@ -1,1 +1,6 @@
-case,subcase_id,method,seed,n_successful_trials,median_time,max_time,allowed_time,process_id,run_order,run_id,original_process_id,original_run_order
+case,subcase_id,method,seed,n_successful_trials,median_time,max_time,allowed_time,process_id,run_order,run_id
+sitar,14,HGAM-GS-FS-CR-K10,18,5,1.6909999999999998,11.191933333333333,13.989916666666666,2,3,sitar__subcase-014__HGAM-GS-FS-CR-K10__seed-18
+sitar,14,HGAM-GS-FS-CR-K10,49,5,1.6909999999999998,11.191933333333333,13.989916666666666,5,9,sitar__subcase-014__HGAM-GS-FS-CR-K10__seed-49
+sitar,14,HGAM-GS-FS-CR-K10,77,5,1.6909999999999998,11.191933333333333,13.989916666666666,6,11,sitar__subcase-014__HGAM-GS-FS-CR-K10__seed-77
+sitar,22,HGAM-GS-FS-CR-K10,52,5,4.610200000000001,9.896783333333333,12.370979166666666,9,8,sitar__subcase-022__HGAM-GS-FS-CR-K10__seed-52
+sitar,22,HGAM-GS-FS-CR-K10,20,5,4.610200000000001,9.896783333333333,12.370979166666666,11,6,sitar__subcase-022__HGAM-GS-FS-CR-K10__seed-20

@@ -113,6 +113,10 @@ read_simstudy_iridis <- function(iridis_dir, ids = NULL, drop = NULL, summary_fu
 
 
 find_process_ids <- function(allowed_time, time_each, back) {
+    if (!requireNamespace("knapsack", quietly = TRUE)) {
+        stop("HPC job packing requires the optional knapsack package; ",
+             "see the README for installation information.", call. = FALSE)
+    }
     if(any(is.na(allowed_time)))
         stop("do not have timing information for some setups")
     ## use large multiplier as knapsack::binpacking needs weights to be integers

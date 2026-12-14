@@ -5,5 +5,6 @@ case,decision,n_cells
 3re,borderline,1
 3re,include,161
 sitar,borderline,1
+sitar,exclude_resource,2
 sitar,exclude_unreliable,24
-sitar,include,137
+sitar,include,135

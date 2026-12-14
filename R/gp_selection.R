@@ -2,12 +2,14 @@ choose_gp_method <- function(method) {
     dplyr::case_when(
         method %in% c("Oracle-GP", "Oracle-SITAR") ~ "Individual",
 
-        method == "AdaStruMM" ~ "EmpiricalCorrected",
+        method %in% c("AdaStruMM", "AdaStruMM-FVE95",
+                      "AdaStruMM-FVE99", "AdaStruMM-FVE999") ~ "EmpiricalCorrected",
 
         grepl("^PACE", method) ~ "FPC",
         grepl("^FACE", method) ~ "FPC",
 
-        method %in% c("HGAM-GS", "SITAR") ~ "Empirical",
+        grepl("^HGAM-", method) ~ "Empirical",
+        method == "SITAR" ~ "Empirical",
         grepl("^bayesFPCA", method) ~ "FPC",
         grepl("^Di", method) ~ "Empirical",
         grepl("^Goldsmith", method) ~ "Empirical",
