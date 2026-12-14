@@ -48,13 +48,12 @@ remotes::install_deps(dependencies = NA)
 ```
 
 The pinned revisions correspond to `adastrumm` 0.2.0 (`paper-v1`) and
-`simpleclust` 0.1.1 (`v0.1.1`). The local revision smoke test and figure
-regeneration were run under R 4.6.1 on Linux with `mgcv` 1.9-4 and
-`tikzDevice` 0.12.6; the smoke test used the revised `simpleclust` fitting
-code before the documentation-only version increment. These are compatibility
+`simpleclust` 0.1.1 (`v0.1.1`). Both pinned revisions were installed
+directly from GitHub and used successfully in the revision smoke test.
+The smoke test and figure regeneration were run under R 4.6.1 on Linux,
+with `mgcv` 1.9-4 and `tikzDevice` 0.12.6. These are compatibility
 checks, not a record of all package versions on the original HPC system.
 The complete historical environment is not locked by these instructions.
-A LaTeX installation compatible with `tikzDevice` is needed for figure regeneration.
 
 The optional `knapsack` package is used only for packing jobs into HPC
 processes. It is not required for regenerating figures or summaries, the
